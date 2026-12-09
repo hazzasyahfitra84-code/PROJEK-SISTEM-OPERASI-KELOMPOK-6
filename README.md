@@ -37,6 +37,6 @@ Melakukan instalasi dan persiapan lingkungan virtualisasi menggunakan Ubuntu 24.
 
 **Dokumentasi Progress 2:**
 
-📁 [Lihat Laporan dan Dokumentasi Progress 2](Progress-2/README.md)
+📁 [Lihat Laporan dan Dokumentasi Progress 2](progress2/README.md)
 
 ---

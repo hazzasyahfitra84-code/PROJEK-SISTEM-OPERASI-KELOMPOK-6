@@ -40,3 +40,14 @@ Melakukan instalasi dan persiapan lingkungan virtualisasi menggunakan Ubuntu 24.
 📁 [Lihat Laporan dan Dokumentasi Progress 2](progress2/README.md)
 
 ---
+
+## Progress 3 – Pembuatan dan Konfigurasi Virtual Machine
+
+Dokumentasi Progress 3 meliputi:
+- Pembuatan dua Virtual Machine menggunakan QEMU/KVM.
+- Instalasi Ubuntu Server 24.04.5.
+- Konfigurasi CPU, RAM, dan penyimpanan.
+- Konfigurasi jaringan NAT.
+- Pengujian koneksi antar-VM.
+
+**[Lihat Dokumentasi Progress 3](progress3/dokumentasi/progress3.md)**

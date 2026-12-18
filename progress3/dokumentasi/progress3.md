@@ -58,3 +58,7 @@ dokumentasi/screenshot, meliputi:
 - Alamat IP masing-masing VM.
 - Pengujian koneksi antar-VM.
 - Verifikasi penggunaan KVM.
+
+### Laporan Progress 3
+
+[Lihat Laporan Progress 3 (PDF)](../laporan/Laporan_Progress_3.pdf)

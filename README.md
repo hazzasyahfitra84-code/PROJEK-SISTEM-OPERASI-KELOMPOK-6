@@ -51,3 +51,7 @@ Dokumentasi Progress 3 meliputi:
 - Pengujian koneksi antar-VM.
 
 **[Lihat Dokumentasi Progress 3](progress3/dokumentasi/progress3.md)**
+
+### Laporan Progress 3
+
+[📄 Lihat Laporan Progress 3 (PDF)](progress3/laporan/Laporan_Progress_3.pdf)

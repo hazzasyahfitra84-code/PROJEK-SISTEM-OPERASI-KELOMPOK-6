@@ -55,3 +55,35 @@ Dokumentasi Progress 3 meliputi:
 ### Laporan Progress 3
 
 [📄 Lihat Laporan Progress 3 (PDF)](progress3/laporan/Laporan_Progress_3.pdf)
+
+---
+
+## Progress 4 – Pengujian dan Evaluasi Hypervisor Mini
+
+**Status: Selesai**
+
+Tahap pengujian dilakukan untuk mengevaluasi performa dan kestabilan dua Virtual Machine yang telah dibuat pada Progress 3.
+
+**Kegiatan yang telah dilakukan:**
+
+- Benchmark performa CPU menggunakan Sysbench.
+- Benchmark kecepatan transfer memori pada masing-masing VM.
+- Pengujian kestabilan CPU selama 60 detik.
+- Pemeriksaan penggunaan RAM dan swap sebelum serta sesudah pengujian.
+- Analisis dan perbandingan hasil pengujian VM1 dan VM2.
+
+**Dokumentasi Progress 4:**
+
+📁 [Lihat Dokumentasi Pengujian Progress 4](progress4/dokumentasi/progress4.md)
+
+**Laporan Progress 4:**
+
+📄 [Lihat Laporan Progress 4 (PDF)](progress4/laporan/LAPORAN_PROGRESS_4_KELOMPOK6.pdf)
+
+**Hasil Pengujian:**
+
+📁 [Lihat File Hasil Pengujian Sysbench](progress4/hasil-pengujian/)
+
+**Screenshot Pengujian:**
+
+📁 [Lihat Dokumentasi Screenshot](progress4/dokumentasi/screenshot/)
